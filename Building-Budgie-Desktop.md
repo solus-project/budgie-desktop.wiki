@@ -1,9 +1,6 @@
 ## Build Dependencies
 
-budgie-desktop has a number of build dependencies that must be present
-before attempting configuration. The names are different depending on
-distribution, so the pkg-config names, and the names within Solus, are
-given:
+budgie-desktop has a number of build dependencies that must be present before attempting configuration. The names are different depending on distribution. The following is a list of `pkg-config` dependencies currently required to build Budgie from source.
 
 - accountsservice >= 0.6
 - gio-2.0 >= 2.46.0
