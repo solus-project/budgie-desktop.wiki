@@ -44,11 +44,27 @@ git submodule init
 git submodule update
 ```
 
-## Building
+## Configuring
+
+### Solus
+
+Solus has special requirements and mandates the use of stateless XDG paths, as well as using the OS default CFLAGS:
+
+```bash
+cd budgie-desktop
+meson --prefix /usr --libdir /usr/lib64 --sysconfdir /etc -Dwith-stateless=true build --buildtype plain
+```
+
+### All other distributions
 
 ```bash
 cd budgie-desktop
 meson build --prefix=/usr --sysconfdir=/etc
+```
+
+## Building
+
+```bash
 cd build
 ninja -j$(($(getconf _NPROCESSORS_ONLN)+1))
 sudo ninja install
