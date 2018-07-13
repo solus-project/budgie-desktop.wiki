@@ -31,7 +31,7 @@ And:
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it glib2-devel libgtk-3-devel gtk-doc libpeas-devel gobject-introspection-devel util-linux-devel pulseaudio-devel libgnome-menus-devel libgnome-desktop-devel gnome-bluetooth-devel mutter-devel polkit-devel libwnck-devel upower-devel accountsservice-devel ibus-devel vala meson sassc -c system.devel
+sudo eopkg it glib2-devel libgtk-3-devel gtk-doc gnome-settings-daemon-devel libpeas-devel gobject-introspection-devel util-linux-devel pulseaudio-devel libgnome-menus-devel libgnome-desktop-devel gnome-bluetooth-devel mutter-devel polkit-devel libwnck-devel upower-devel accountsservice-devel ibus-devel vala meson sassc -c system.devel
 ```
 
 
