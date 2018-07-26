@@ -2,24 +2,24 @@
 
 budgie-desktop has a number of build dependencies that must be present before attempting configuration. The names are different depending on distribution. The following is a list of `pkg-config` dependencies currently required to build Budgie from source.
 
-- accountsservice >= 0.6
+- accountsservice >= 0.6.40
 - gio-2.0 >= 2.46.0
 - gio-unix-2.0 >= 2.46.0
-- gnome-bluetooth-1.0 >= 3.18.0
-- gnome-desktop-3.0 >= 3.18.0
+- gnome-bluetooth-1.0 >= 3.22.0
+- gnome-desktop-3.0 >= 3.22.0
 - gobject-2.0 >= 2.44.0
 - gobject-introspection-1.0 >= 1.44.0
-- gtk+-3.0 >= 3.16.0
-- ibus-1.0 >= 1.5.11
-- libgnome-menu-3.0 >= 3.10.1
+- gtk+-3.0 >= 3.22.0
+- ibus-1.0 >= 1.5.10
+- libgnome-menu-3.0 >= 3.10.3
 - libpeas-gtk-1.0 >= 1.8.0
 - libpulse >= 2
 - libwnck >= 3.14.0
 - meson
-- mutter >= 3.18.0
+- mutter >= 3.22.0
 - polkit-agent-1 >= 0.110
 - polkit-gobject-1 >= 0.110
-- upower-glib >= 0.9.20
+- upower-glib >= 0.99.0
 - uuid
 
 And:
