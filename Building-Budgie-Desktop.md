@@ -7,6 +7,7 @@ budgie-desktop has a number of build dependencies that must be present before at
 - gio-unix-2.0 >= 2.46.0
 - gnome-bluetooth-1.0 >= 3.22.0
 - gnome-desktop-3.0 >= 3.22.0
+- gnome-settings-daemon >= 3.22.0
 - gobject-2.0 >= 2.44.0
 - gobject-introspection-1.0 >= 1.44.0
 - gtk+-3.0 >= 3.22.0
@@ -24,7 +25,7 @@ budgie-desktop has a number of build dependencies that must be present before at
 
 And:
 
-- vala >= 0.28
+- vala >= 0.40.0
 - gtk-doc (For documentation building from git only)
 - sassc (to build theming)
 
