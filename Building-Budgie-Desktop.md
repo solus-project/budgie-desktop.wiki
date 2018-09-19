@@ -41,6 +41,11 @@ sudo eopkg it glib2-devel libgtk-3-devel gtk-doc gnome-settings-daemon-devel lib
 sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-2-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
 ```
 
+### Install build dependencies on Fedora
+
+```bash
+sudo dnf install accountsservice-devel git glib2-devel gnome-bluetooth-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libX11-devel libXtst-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala
+```
 
 ## Cloning the repository
 
