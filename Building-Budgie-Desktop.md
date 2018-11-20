@@ -77,9 +77,8 @@ meson build --prefix=/usr --sysconfdir=/etc
 ## Building
 
 ```bash
-cd build
-ninja -j$(($(getconf _NPROCESSORS_ONLN)+1))
-sudo ninja install
+ninja -j$(($(getconf _NPROCESSORS_ONLN)+1)) -C build
+sudo ninja install -C build
 ```
 
 **Note**: When building a distro package, please ensure you use:
