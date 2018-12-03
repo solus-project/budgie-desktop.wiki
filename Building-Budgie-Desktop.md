@@ -2,6 +2,7 @@
 
 budgie-desktop has a number of build dependencies that must be present before attempting configuration. The names are different depending on distribution. The following is a list of `pkg-config` dependencies currently required to build Budgie from source.
 
+- alsa-lib >= 1.1.0
 - accountsservice >= 0.6.40
 - gio-2.0 >= 2.46.0
 - gio-unix-2.0 >= 2.46.0
@@ -32,7 +33,7 @@ And:
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it glib2-devel libgtk-3-devel gtk-doc gnome-settings-daemon-devel libpeas-devel gobject-introspection-devel util-linux-devel pulseaudio-devel libgnome-menus-devel libgnome-desktop-devel gnome-bluetooth-devel mutter-devel polkit-devel libwnck-devel upower-devel accountsservice-devel ibus-devel vala meson sassc -c system.devel
+sudo eopkg it alsa-lib-devel glib2-devel libgtk-3-devel gtk-doc gnome-settings-daemon-devel libpeas-devel gobject-introspection-devel util-linux-devel pulseaudio-devel libgnome-menus-devel libgnome-desktop-devel gnome-bluetooth-devel mutter-devel polkit-devel libwnck-devel upower-devel accountsservice-devel ibus-devel vala meson sassc -c system.devel
 ```
 
 ### Install build dependencies on Ubuntu 18.04
