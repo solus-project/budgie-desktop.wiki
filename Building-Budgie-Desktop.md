@@ -2,8 +2,8 @@
 
 budgie-desktop has a number of build dependencies that must be present before attempting configuration. The names are different depending on distribution. The following is a list of `pkg-config` dependencies currently required to build Budgie from source.
 
-- alsa-lib >= 1.1.0
 - accountsservice >= 0.6.40
+- alsa-lib >= 1.1.0
 - gio-2.0 >= 2.46.0
 - gio-unix-2.0 >= 2.46.0
 - gnome-bluetooth-1.0 >= 3.22.0
@@ -26,14 +26,14 @@ budgie-desktop has a number of build dependencies that must be present before at
 
 And:
 
-- vala >= 0.40.0
 - gtk-doc (For documentation building from git only)
 - sassc (to build theming)
+- vala >= 0.40.0
 
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it alsa-lib-devel glib2-devel libgtk-3-devel gtk-doc gnome-settings-daemon-devel libpeas-devel gobject-introspection-devel util-linux-devel pulseaudio-devel libgnome-menus-devel libgnome-desktop-devel gnome-bluetooth-devel mutter-devel polkit-devel libwnck-devel upower-devel accountsservice-devel ibus-devel vala meson sassc -c system.devel
+sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgnome-desktop-devel libgnome-menus-devel libpeas-devel libwnck-devel meson mutter-devel polkit-devel pulseaudio-devel sassc upower-devel vala -c system.devel
 ```
 
 ### Install build dependencies on Ubuntu 18.04
@@ -51,10 +51,9 @@ sudo dnf install accountsservice-devel git glib2-devel gnome-bluetooth-libs-deve
 ## Cloning the repository
 
 ```bash
-git clone https://github.com/budgie-desktop/budgie-desktop.git
+git clone https://github.com/solus-project/budgie-desktop.git
 cd budgie-desktop
-git submodule init
-git submodule update
+git submodule update --init
 ```
 
 ## Configuring
