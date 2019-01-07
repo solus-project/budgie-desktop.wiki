@@ -14,6 +14,7 @@ budgie-desktop has a number of build dependencies that must be present before at
 - gtk+-3.0 >= 3.22.0
 - ibus-1.0 >= 1.5.10
 - libgnome-menu-3.0 >= 3.10.3
+- libnotify >= 0.7
 - libpeas-gtk-1.0 >= 1.8.0
 - libpulse >= 2
 - libwnck >= 3.14.0
@@ -33,7 +34,7 @@ And:
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgnome-desktop-devel libgnome-menus-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala -c system.devel
+sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala -c system.devel
 ```
 
 ### Install build dependencies on Ubuntu 18.04
