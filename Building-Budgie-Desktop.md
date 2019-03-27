@@ -40,7 +40,7 @@ sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc
 ### Install build dependencies on Ubuntu 18.04
 
 ```bash
-sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-2-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-2-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
 ```
 
 ### Install build dependencies on Fedora
