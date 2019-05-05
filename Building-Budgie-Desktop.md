@@ -49,6 +49,12 @@ sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsser
 sudo dnf install accountsservice-devel git glib2-devel gnome-bluetooth-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libX11-devel libXtst-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala
 ```
 
+### Install build dependencies on Sabayon
+
+```bash
+sudo equo i dev-util/re2c dev-libs/libsass dev-lang/sassc dev-util/intltool dev-util/ninja dev-util/itstool app-text/docbook-sgml-dtd app-text/docbook-dsssl-stylesheets dev-util/meson dev-util/gtk-doc-am app-text/yelp-tools dev-util/gtk-doc
+```
+
 ## Cloning the repository
 
 ```bash
