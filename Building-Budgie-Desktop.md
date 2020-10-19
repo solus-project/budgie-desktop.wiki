@@ -37,11 +37,19 @@ And:
 sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala -c system.devel
 ```
 
-### Install build dependencies on Ubuntu 18.04
+### Install build dependencies on Debian & Ubuntu
 
 ```bash
-sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-2-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+sudo apt build-dep budgie-desktop
 ```
+
+The manual method for dependency installation is:
+
+```
+sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-6-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+```
+
+Note - mutter library versions will vary depending upon the version of libmutter your are targeting
 
 ### Install build dependencies on Fedora
 
@@ -72,6 +80,12 @@ Solus has special requirements and mandates the use of stateless XDG paths, as w
 ```bash
 cd budgie-desktop
 meson --prefix /usr --libdir /usr/lib64 --sysconfdir /etc -Dwith-stateless=true build --buildtype plain
+```
+### Debian & Ubuntu
+
+```bash
+cd budgie-desktop
+meson build --prefix=/usr --libdir=/usr/lib
 ```
 
 ### All other distributions
