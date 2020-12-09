@@ -28,4 +28,4 @@ Next, perform the actions required to cause the segfault. You should see somethi
 
 Type `backtrace full` and press `Enter` / Return. This may provide a considerable backtrace of content.
 
-Once it is done and you see the `(gdb)` prompt, type `quit` and upload the `txt` file generated in the bug report. You bring back your budgie panel back by opening a Terminal and typing `budgie-panel --replace &!` then pressing `Ctrl+D` to detach from that process.
+Once it is done and you see the `(gdb)` prompt, type `quit` and upload the `txt` file generated in the bug report. You bring back your budgie panel by opening a Terminal and typing `budgie-panel --replace &!` then pressing `Ctrl+D` to detach from that process.
