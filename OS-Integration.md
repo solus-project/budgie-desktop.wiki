@@ -1,3 +1,7 @@
+## Budgie Screensaver
+
+[Budgie Screensaver](https://github.com/getsolus/budgie-screensaver) is a required separate component of budgie-desktop, which we check upon configure time during build. Budgie Screensaver is required for functional locking of Budgie Desktop. Please use v4.0 or higher.
+
 ## GSettings Overrides
 
 To override default GSettings key / values, you should implement gschema overrides. For an example
